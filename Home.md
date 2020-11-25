@@ -96,13 +96,14 @@ Exercise 1:
 Exercise 2: API Rest
 - POST localhost:5000/ping => pong
 
-
 Exercise 3: Raven DB : 
 	Text search/lookup
 	Constraint unicity
 	Indexation
+	
+Exercise 4: create index.html with AG GRid to display a table
 
-
+Exercise 5: integrate Swagger into spring
 
 
 
