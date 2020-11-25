@@ -1,0 +1,100 @@
+Data model:
+
+Inventory {
+    name
+}
+ZoneDef:8AE3 {
+    Name: "8AE3"
+}
+
+ProductDef::T001 {
+    name: "TV LG Screen"
+}
+
+Package::TV001: {
+    Zone: "ZoneDef:8AE3",
+    Items: [
+        {
+            ProductDef: "ProductDef::T001"
+            Quantity: 1
+        }
+    ]
+}
+
+Package::TVBase001: {
+    Zone: "ZoneDef:8AE3",
+    Items: [
+        {
+            ProductDef: "ProductDef::T003"
+            Quantity: 103
+        },
+    ]
+} 
+
+#API
+-----
+CRUD ProductDef
+-
+-
+-
+
+CRUD Inventory
+- GetInventory(name) => inventory
+- GetInventory(id) => inventory
+- GetAllInventory() => [inventory,...]
+- CreateInventory(name) => inventoryId
+- DeleteInventory(id) => OK / KO
+- UpdateInventoryName(id, name) => OK / KO
+
+CRUD Zone
+- GetZone(name) => zone
+- GetZone(id) => zone
+- GetAllZone() => [zone,...]
+- CreateZone(name) => zoneId
+- DeleteZone(id) => OK / KO
+- UpdateZoneName(id, name) => OK / KO
+- CreateZone(name) => zoneId
+- DeleteZone(zoneid) => OK / KO
+- UpdateZone(zoneId, name) => OK / KO
+
+- CRUD Package
+- CreatePackage(packakge) => packageId
+- DeletePakcage(packakge) => OK / KO
+- UpdatePackageZone(packageId, newZoneId) => OK / KO
+
+- CRUD Package.Items
+- SetItemsQuantity(packageId, producDefId, quantity) => OK / KO
+- AddItems(packageId, producDefId, quantity) => OK / KO
+- RemoveItems(packageId, producDefId, quantity) => OK / KO 
+
+//Find / Read / GET
+- GetLocation(producDefId, 100?)
+- GetAvaiability(producDefId, 100?)
+
+#FrontEnd UI
+-----
+Screen 
+- ProductDef
+- Zone
+- Package
+- Lookup
+
+---------------------------
+
+Exercise 1:
+- Java Console - writedatabase - read database
+
+Exercise 2: API Rest
+- POST localhost:5000/ping => pong
+
+
+Exercise 3: Raven DB : 
+	Text search/lookup
+	Constraint unicity
+	Indexation
+
+
+
+
+
+
