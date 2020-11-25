@@ -10,6 +10,8 @@ ZoneDef:8AE3 {
 
 ProductDef::T001 {
     name: "TV LG Screen"
+    unit: "piece"
+    book_quantity: 100
 }
 
 Package::TV001: {
@@ -67,11 +69,16 @@ CRUD Zone
 - CRUD Package.Items
 - SetItemsQuantity(packageId, producDefId, quantity) => OK / KO
 - AddItems(packageId, producDefId, quantity) => OK / KO
-- RemoveItems(packageId, producDefId, quantity) => OK / KO 
+- RemoveItems(packageId, producDefId, quantity) => OK / KO + remove book (Delivery)
 
 //Find / Read / GET
 - GetLocation(producDefId, 100?)
 - GetAvaiability(producDefId, 100?)
+
+## Booking
+- SetBook(productRefId, book_quantity) { add book_quantity } //admin only
+- AddBook(productRefId, quantity) { add book_quantity }
+
 
 #FrontEnd UI
 -----
