@@ -1,5 +1,6 @@
 Data model:
 
+```
 Inventory {
     name
 }
@@ -30,6 +31,7 @@ Package::TVBase001: {
         },
     ]
 } 
+```
 
 #API
 -----
