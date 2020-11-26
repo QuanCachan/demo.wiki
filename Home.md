@@ -76,7 +76,7 @@ CRUD Zone
 - GetAvaiability(producDefId, 100?)
 
 ## Booking
-- SetBook(productRefId, book_quantity) { add book_quantity } //admin only
+- SetBook(productRefId, book_quantity) { set book_quantity } //admin only
 - AddBook(productRefId, quantity) { add book_quantity }
 
 
