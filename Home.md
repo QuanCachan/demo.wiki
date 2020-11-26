@@ -15,6 +15,7 @@ ProductDef::T001 {
 }
 
 Package::TV001: {
+    RFIDtagId: "123"
     Zone: "ZoneDef:8AE3",
     Items: [
         {
@@ -25,6 +26,7 @@ Package::TV001: {
 }
 
 Package::TVBase001: {
+    RFIDtagId: "324"
     Zone: "ZoneDef:8AE3",
     Items: [
         {
@@ -63,12 +65,16 @@ CRUD Zone
 
 - CRUD Package
 - CreatePackage(packakge) => packageId
-- DeletePakcage(packakge) => OK / KO
+- DeletePackage(packakge) => OK / KO
 - UpdatePackageZone(packageId, newZoneId) => OK / KO
 
 - CRUD Package.Items
 - SetItemsQuantity(packageId, producDefId, quantity) => OK / KO
+
+//ImportItems to the inventory
 - AddItems(packageId, producDefId, quantity) => OK / KO
+
+//ExportItems out of the inventory
 - RemoveItems(packageId, producDefId, quantity) => OK / KO + remove book (Delivery)
 
 //Find / Read / GET
