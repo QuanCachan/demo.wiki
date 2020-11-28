@@ -69,7 +69,7 @@ CRUD Zone
 - DeleteZone(zoneid) => OK / KO
 - UpdateZone(zoneId, name) => OK / KO
 
-- CRUD Package
+CRUD Package
 - CreatePackage(packakge) => packageId
 - DeletePackage(packakge) => OK / KO
 - UpdatePackageZone(packageId, newZoneId) => OK / KO
