@@ -37,7 +37,7 @@ Package::TVBase001: {
     Items: [
         {
             ProductDef: "ProductDef::T003"
-            Quantity: 103
+            Quantity: 104
         },
     ]
 } 
@@ -47,14 +47,11 @@ Package::TVBase001: {
 -----
 
 CRUD ProductDef
-- GetProductDef(name) => productDef
 - GetProductDef(id) => productDef
 - GetProductDef() => [productDef,...]
-- CreateProductDef(name) => productDefId
+- CreateProductDef(name, provider, tag...) => productDefId
 - DeleteProductDef(id) => OK / KO
 - UpdateProductDefName(id, name) => OK / KO
--
--
 
 CRUD Inventory
 - GetInventory(name) => inventory
@@ -87,11 +84,11 @@ CRUD Package
 - AddItems(packageId, producDefId, quantity) => OK / KO
 
 //ExportItems out of the inventory
-- RemoveItems(packageId, producDefId, quantity) => OK / KO + remove book (Delivery)
+- RemoveItems(packageId, producDefId, quantity) => OK  + remove book (Delivery) / KO
 
 //Find / Read / GET
 - GetLocation(producDefId, 100?)
-- GetAvaiability(producDefId, 100?)
+- GetAvailability(producDefId, 100?)
 
 ## Booking
 - SetBook(productRefId, book_quantity) { set book_quantity } //admin only
