@@ -45,8 +45,14 @@ Package::TVBase001: {
 
 #API
 -----
+
 CRUD ProductDef
--
+- GetProductDef(name) => productDef
+- GetProductDef(id) => productDef
+- GetProductDef() => [productDef,...]
+- CreateProductDef(name) => productDefId
+- DeleteProductDef(id) => OK / KO
+- UpdateProductDefName(id, name) => OK / KO
 -
 -
 
