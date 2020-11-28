@@ -15,12 +15,18 @@ ProductDef::T001 {
 }
 
 Package::TV001: {
-    RFIDtagId: "123"
+    RFIDtagId: "123",
     Zone: "ZoneDef:8AE3",
     Items: [
         {
-            ProductDef: "ProductDef::T001"
+            ProductDef: "ProductDef::T001",
+            unit: "piece",
             Quantity: 1
+        },
+        {
+             ProductDef: "ProductDef::T002",
+             unit: "kg",
+             Quantity: 10
         }
     ]
 }
