@@ -4,6 +4,7 @@
 Inventory {
     name
 }
+
 ZoneDef:8AE3 {
     Name: "8AE3"
 }
