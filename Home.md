@@ -106,7 +106,31 @@ Screen
 
 ---------------------------
 
+Exercise 1: ok
+- Java Console - writedatabase - read database
 
+Exercise 2: API Rest : ok
+- POST localhost:5000/ping => pong
+
+Exercise 3: Raven DB : 
+	Text search/lookup
+	Constraint unicity
+	Indexation
+	
+Exercise 4: create index.html with AG GRid to display a table : ok
+
+Exercise 5: integrate Swagger into spring : ok
+
+Exercise 6: display product list in AG Grid : ok
+
+Exercise 7: database in memory --> CRD Junit unit test scenario
+			database Raven --> CRD integration test scenario
+			
+Exercise 8: download pictogram imgs
+
+Exercise 9: auto generate database : bogus/javafaker
+
+Exercise 10: Mock request in front-end : axios-mock-adapter
 
 
 
